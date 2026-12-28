@@ -23,16 +23,16 @@ Reference Mods
 ---
 Arbitrarily assigning difficulties does not make sense, so we have picked reference mods to establish what each difficulty means. All the mods are ranked on "Insane" or the equivalent hardest difficulty, with no cheats or self imposed challenges.
 
-- Z: **soon. :D**
+- Z: K2 - The Shadows of Order (Nightmare)
 - X: Stick War 2 Kaizo
 	- X-:
 	- A+:
 - A: Stick War 2+ Episode 2
-	- A-: Stick War 2 Hell on Earth
+	- A-: K2 - The Shadows of Order (Insane)
 	- B+: The Mysterious Unknown (Unnerfed)
 - B: Stick War 2 Chaos Retaliation
 	- B-:
-	- C+:
+	- C+: K2 - The Shadows of Order (Hard)
 - C: Stick War 2 Chaos Campaign
 	- C-:
 	- D+: Stick War 1
