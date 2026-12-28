@@ -45,8 +45,8 @@ A "Modification" or a "Mod" is any modified build of an official Stick War game.
 ### 3.3 Creating Classic Stick War Game Modifications
 You MAY create modifications of the classic Stick War games, provided that you comply with the following terms:
 1. You may NOT title your modification in such a way that either implies it is officially made/endorsed by Max Games Studios, or confuses players into thinking it is canonical/official/remastered when it is not.
-  - For instance, the following titles are not allowed as they can be confused for official games: "Stick War 3: Chaos Empire", "Stick War Legacy 2", "Stick War 2: Legacy", "Stick War 2: Definitive Edition", "Stick War: Ultimate Edition", "Stick War: Remastered", etc.
-  - The following titles are allowed for example: "Stick War 2: The Rise of Chaos", "Stick War 2: Enhancement Mod", "Stick War: Kaizo", etc.
+    - For instance, the following titles are not allowed as they can be confused for official games: "Stick War 3: Chaos Empire", "Stick War Legacy 2", "Stick War 2: Legacy", "Stick War 2: Definitive Edition", "Stick War: Ultimate Edition", "Stick War: Remastered", etc.
+    - The following titles are allowed for example: "Stick War 2: The Rise of Chaos", "Stick War 2: Enhancement Mod", "Stick War: Kaizo", etc.
 2. You may NOT offer your modifications behind a paywall, required donation, or any other commercial use, including in-game advertising.
 3. You may NOT include malware, adware, trackers, or otherwise harmful capabilities in your modifications.
 4. You may NOT present your or other people's modifications as official work.
