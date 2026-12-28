@@ -11,7 +11,7 @@ STICK WAR is intellectual property of Max Games Studios. All the official games,
 ### 1.3 Relationship with Other Terms
 This license does not exist in isolation. Official terms of service and licenses from Max Games Studios apply. Notably:
   - [Fair Play and Community Guidelines](https://support.maxgames.com/hc/en-us/articles/39875353021851-Fair-Play-Community-Guidelines) for **Stick War: Saga**.
-  - [Stick Empires Terms of Service](./LICENSE_SE).
+  - [Stick Empires Terms of Service](./LICENSE_SE.md).
 
 ### 1.4 Who this License Applies to
 This license applies to anyone looking to make, play, transform, or make content regarding modified versions ("**Mods**") of Stick War games. It declares what is allowed and what is forbidden. By hosting or playing mods hosted on this website (https://sw2cm.github.io/stick-war-mods/), you agree to the terms in this license.
@@ -60,7 +60,7 @@ You MAY create modifications of the classic Stick War games, provided that you c
 4. You MAY include your own terms for others modifying your modifications (for instance, you may allow others to freely modify your modifications provided they do not use LLM's to assisst in code generation).
 
 ### 3.5 Modifying Stick Empires
-In addition to the classic Stick War game modification terms, Stick Empires modifications must comply with the Stick Empires Terms of service. You may read a copy of the terms [here](./LICENSE_SE).
+In addition to the classic Stick War game modification terms, Stick Empires modifications must comply with the Stick Empires Terms of service. You may read a copy of the terms [here](./LICENSE_SE.md).
 
 
 
